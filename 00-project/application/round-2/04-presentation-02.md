@@ -50,7 +50,7 @@ Az adatbázis megbízhatósága áll a felhasználói élmény hátterében.
 4. **Ütközésvizsgálat:** Tranzakciós újraellenőrzés a háttérben.
 5. **Visszajelzés:** Sikeres rögzítés és díjszámítás, vagy rollback.
 
-<!-- @col-break -->
+---
 
 ## Fő követelmények
 - **Kötelező:** Szabad hely keresése, tranzakciós foglalás és lemondás, saját foglalások kezelése.
@@ -144,7 +144,7 @@ Natív SQL Server tranzakciókezelés, mérhető lekérdezési teljesítmény é
 Iteratív megvalósítás az adatmodelltől a terheléses mérésekig.
 
 1. **Környezet és adatmodell (M1):** SQL Server fejlesztői környezet, verziókezelt repó, 3NF adatbázis-séma és megszorítások létrehozása.
-2. **T-SQL üzleti logika (M2):** Tárolt eljárások, függvények és triggerek implementálása a foglaláshoz, be-/kihajtáshoz és díjszámításhoz.
+2. **T-SQL üzleti logika (M2):** Tárolt eljárások, függvények és triggerek implementálása a foglaláshoz, be/kihajtáshoz és díjszámításhoz.
 3. **Konkurencia és adatgenerálás (M3):** Két zárolási/tranzakciós megközelítés terheléses tesztelése, 100 000+ tesztesemény generálása.
 4. **Lekérdezések és optimalizálás (M4):** Min. 10 komplex SQL lekérdezés elkészítése, min. 5 lekérdezés optimalizálása végrehajtási tervek alapján.
 5. **Webes felület és dokumentáció (M5):** Ügyfél- és üzemeltetői nézet bekötése az eljárásokra, mérési eredmények és hibakezelés dokumentálása.
@@ -175,7 +175,7 @@ A megvalósítás során kezelendő fő technikai és tervezési kockázatok.
 Az azonnali teendők a 2. féléves fejlesztés elindításához.
 
 - **Környezet előkészítése:** Microsoft SQL Server példány és reprodukálható, verziókezelt adatbázis-szkriptek kialakítása.
-- **Végleges E-R modell:** A legalább 12 táblás séma, kulcsok, állapotátmenetek és díjszámítási szabályok pontosítása.
+- **Végleges ER modell:** A legalább 12 táblás séma, kulcsok, állapotátmenetek és díjszámítási szabályok pontosítása.
 - **Zárolási kísérlet:** A párhuzamos foglalások ütközésvizsgálatának prototipizálása két eltérő T-SQL tranzakciós megközelítéssel.
 - **Backend választás:** A vékony szolgáltatásréteg technológiájának és az SQL Server kapcsolatkezelésének (driver, connection pooling) véglegesítése.
 
