@@ -41,8 +41,6 @@ Adatbázis-központú üzleti logika és biztonságos tranzakciókezelés.
 
 Az adatbázis megbízhatósága áll a felhasználói élmény hátterében.
 
-<!-- @columns 2 5 -->
-
 ## Ügyfél útja
 1. **Keresés:** Időintervallum megadása.
 2. **Lekérdezés:** Szabad parkolóhelyek listázása.
@@ -71,14 +69,12 @@ Az adatbázis megbízhatósága áll a felhasználói élmény hátterében.
 
 Az architektúra magja a Microsoft SQL Server alapú, szigorú integritású relációs adatbázis.
 
-<!-- @columns 2 5 -->
-
 ## Adatbázis-platform
 - **RDBMS:** Microsoft SQL Server
 - **Nyelv:** SQL és T-SQL
 - **Integritás:** Elsődleges és idegen kulcsok, hivatkozási integritás, egyediségi és ellenőrző megszorítások (`UNIQUE`, `CHECK`)
 
-<!-- @col-break -->
+---
 
 ## Adatmodell (min. 12 tábla, 3NF)
 - Parkolóházak, szintek, parkolóhelyek, parkolóhely-állapotok
@@ -98,14 +94,12 @@ Az architektúra magja a Microsoft SQL Server alapú, szigorú integritású rel
 
 Egyértelmű felelősségmegosztás az adatbázis- és a webes réteg között.
 
-<!-- @columns 2 5 -->
-
 ## Adatbázis-oldali logika (T-SQL)
 - **Tárolt eljárások és függvények:** Szabad hely keresése, foglalás létrehozása és lemondása
 - **Folyamatkezelés:** Be- és kihajtás kezelése, parkolási díj számítása
 - **Triggerek:** Állapotváltozások követése és naplózási feladatok indokolt esetben
 
-<!-- @col-break -->
+---
 
 ## Webes réteg (demonstráció)
 - Korszerű szerver- és kliensoldali webtechnológia (vékony szolgáltatásréteggel)
