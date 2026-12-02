@@ -122,7 +122,7 @@ Natív SQL Server tranzakciókezelés, mérhető lekérdezési teljesítmény é
 - **Konkurens foglalások:** Legalább két tranzakciós vagy zárolási megközelítés összehasonlítása (pl. pesszimista sorzárolás vs. magasabb izolációs szint) konzisztencia, válaszidő és párhuzamos terhelés szempontjából.
 - **Izolációs szintek:** Az SQL Server izolációs szintjeinek (`READ COMMITTED`, `REPEATABLE READ`, `SERIALIZABLE`, `SNAPSHOT`) vizsgálata a kettős foglalás kizárására.
 - **Tesztadatok:** Reprodukálható szkript legalább 100 000 foglalási és parkolási esemény generálásához.
-- **Összetett lekérdezések (min. 10):** Időintervallum-keresés, foglaltsági és kihasználtsági statisztika, bevételi kimutatás, ügyfél-/járműtörténet, többtáblás aggregáció.
+- **Összetett lekérdezések (min. 10):** Időintervallum-keresés, foglaltsági és kihasználtsági statisztika, bevételi kimutatás, ügyfél-/járműtörténet.
 - **Optimalizálás (min. 5 lekérdezés):** Indexelés és lekérdezés-átírás számszerű előtte-utána kiértékeléssel.
 
 *Mérőeszközök: `Actual Execution Plan`, `SET STATISTICS IO` és `SET STATISTICS TIME`.*
