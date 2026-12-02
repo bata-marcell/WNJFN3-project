@@ -140,7 +140,7 @@ Iteratív megvalósítás az adatmodelltől a terheléses mérésekig.
 1. **Környezet és adatmodell:** SQL Server fejlesztői környezet, verziókezelt repó, 3NF adatbázis-séma és megszorítások létrehozása.
 2. **T-SQL üzleti logika:** Tárolt eljárások, függvények és triggerek implementálása a foglaláshoz, be/kihajtáshoz és díjszámításhoz.
 3. **Konkurencia és adatgenerálás:** Két zárolási/tranzakciós megközelítés terheléses tesztelése, 100 000+ tesztesemény generálása.
-4. **Lekérdezések és optimalizálás:** Min. 10 komplex SQL lekérdezés elkészítése, min. 5 lekérdezés optimalizálása végrehajtási tervek alapján.
+4. **Lekérdezések:** Min. 10 komplex SQL lekérdezés elkészítése.
 5. **Webes felület és dokumentáció:** Ügyfél- és üzemeltetői nézet bekötése az eljárásokra, mérési eredmények és hibakezelés dokumentálása.
 
 ---
@@ -154,7 +154,7 @@ Iteratív megvalósítás az adatmodelltől a terheléses mérésekig.
 A megvalósítás során kezelendő fő technikai és tervezési kockázatok.
 
 1. **Konkurencia és deadlock-kockázat:** A túlzott zárolás lassíthatja a rendszert vagy holtponthoz vezethet, a gyenge védelem pedig kettős foglalást okozhat. *Kezelés:* Két SQL Server zárolási/izolációs stratégia terheléses összehasonlítása és indokolt kiválasztása.
-2. **Teljesítmény 100 000+ rekordnál:** Nagy adatmennyiség mellett az időintervallum-keresések és a többtáblás aggregációk lelassulhatnak. *Kezelés:* Célzott összetett és fedő indexek tervezése `Actual Execution Plan` és `STATISTICS IO/TIME` alapján.
+2. **Teljesítmény 100 000+ rekordnál:** Nagy adatmennyiség mellett az időintervallum-keresések és a többtáblás aggregációk lelassulhatnak.
 3. **Fókuszvesztés a webes felületen:** A túlbonyolított frontend elvonhatja az időt az adatbázis-fejlesztéstől. *Kezelés:* Korlátozott, funkcionális UI és vékony szolgáltatásréteg fenntartása.
 4. **Hibás vagy jogosulatlan műveletek:** Érvénytelen kérések inkonzisztens állapotot okozhatnak. *Kezelés:* Szigorú adatbázis-szintű validáció, tranzakciós rollback és dokumentált hibakezelés.
 
