@@ -137,11 +137,11 @@ Natív SQL Server tranzakciókezelés, mérhető lekérdezési teljesítmény é
 
 Iteratív megvalósítás az adatmodelltől a terheléses mérésekig.
 
-1. **Környezet és adatmodell (M1):** SQL Server fejlesztői környezet, verziókezelt repó, 3NF adatbázis-séma és megszorítások létrehozása.
-2. **T-SQL üzleti logika (M2):** Tárolt eljárások, függvények és triggerek implementálása a foglaláshoz, be/kihajtáshoz és díjszámításhoz.
-3. **Konkurencia és adatgenerálás (M3):** Két zárolási/tranzakciós megközelítés terheléses tesztelése, 100 000+ tesztesemény generálása.
-4. **Lekérdezések és optimalizálás (M4):** Min. 10 komplex SQL lekérdezés elkészítése, min. 5 lekérdezés optimalizálása végrehajtási tervek alapján.
-5. **Webes felület és dokumentáció (M5):** Ügyfél- és üzemeltetői nézet bekötése az eljárásokra, mérési eredmények és hibakezelés dokumentálása.
+1. **Környezet és adatmodell:** SQL Server fejlesztői környezet, verziókezelt repó, 3NF adatbázis-séma és megszorítások létrehozása.
+2. **T-SQL üzleti logika:** Tárolt eljárások, függvények és triggerek implementálása a foglaláshoz, be/kihajtáshoz és díjszámításhoz.
+3. **Konkurencia és adatgenerálás:** Két zárolási/tranzakciós megközelítés terheléses tesztelése, 100 000+ tesztesemény generálása.
+4. **Lekérdezések és optimalizálás:** Min. 10 komplex SQL lekérdezés elkészítése, min. 5 lekérdezés optimalizálása végrehajtási tervek alapján.
+5. **Webes felület és dokumentáció:** Ügyfél- és üzemeltetői nézet bekötése az eljárásokra, mérési eredmények és hibakezelés dokumentálása.
 
 ---
 
